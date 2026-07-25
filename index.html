@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Result Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Result Calculator</h1>
+        <p class="subtitle">Enter student details and marks</p>
+
+        <div class="student-details">
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter Student Name"
+            >
+
+            <input
+                type="text"
+                id="rollNumber"
+                placeholder="Enter Roll Number"
+            >
+
+        </div>
+
+        <h2>Subject Marks</h2>
+
+        <div class="subjects">
+
+            <div class="subject">
+                <label>Mathematics</label>
+                <input type="number" id="maths" min="0" max="100">
+            </div>
+
+            <div class="subject">
+                <label>Physics</label>
+                <input type="number" id="physics" min="0" max="100">
+            </div>
+
+            <div class="subject">
+                <label>Chemistry</label>
+                <input type="number" id="chemistry" min="0" max="100">
+            </div>
+
+            <div class="subject">
+                <label>English</label>
+                <input type="number" id="english" min="0" max="100">
+            </div>
+
+            <div class="subject">
+                <label>Computer Science</label>
+                <input type="number" id="computer" min="0" max="100">
+            </div>
+
+            <div class="subject">
+                <label>Electronics</label>
+                <input type="number" id="electronics" min="0" max="100">
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="calculateResult()">
+                Calculate Result
+            </button>
+
+            <button class="reset" onclick="resetResult()">
+                Reset
+            </button>
+
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
